@@ -1,0 +1,49 @@
+:root {
+  --color-navy: #132a47;
+  --color-navy-deep: #0b1e33;
+  --color-accent: #315f98;
+  --color-steel: #7892ac;
+  --color-surface: #f3f6fa;
+  --color-mist: #eaf0f6;
+  --color-border: #e1e7ed;
+  --color-ink: #1b3048;
+  --color-muted: #5a7186;
+  --color-white: #fff;
+  --color-error: #9b3030;
+  --color-success: #186348;
+  --font-heading: 'Manrope Variable', Arial, sans-serif;
+  --font-body: 'Inter Variable', Arial, sans-serif;
+  --h1: clamp(56px, 4.6vw, 62px);
+  --h2: clamp(44px, 3.8vw, 52px);
+  --h3: clamp(26px, 2.1vw, 30px);
+  --card-title: clamp(19px, 1.55vw, 22px);
+  --container-max: 1320px;
+  --gutter: 36px;
+  --gap: 24px;
+  --section-space: clamp(96px, 7.5vw, 112px);
+  --radius-control: 8px;
+  --radius-card: 12px;
+  --radius-media: 16px;
+  --ease-ui: cubic-bezier(0.22, 0.75, 0.22, 1);
+  --ease-swap: cubic-bezier(0.4, 0, 0.2, 1);
+  --tone: 300ms var(--ease-swap);
+  --lift: 420ms var(--ease-ui);
+}
+@media (max-width: 1199px) {
+  :root {
+    --gutter: 24px;
+    --gap: 20px;
+    --section-space: 80px;
+  }
+}
+@media (max-width: 760px) {
+  :root {
+    --gutter: clamp(16px, 5vw, 20px);
+    --gap: 16px;
+    --section-space: 64px;
+    --h1: clamp(36px, 10.5vw, 42px);
+    --h2: clamp(30px, 8.5vw, 36px);
+    --h3: clamp(22px, 6vw, 24px);
+    --card-title: clamp(18px, 4.9vw, 20px);
+  }
+}

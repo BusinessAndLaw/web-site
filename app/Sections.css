@@ -1,0 +1,224 @@
+.band,
+#about {
+  background: var(--color-surface);
+}
+.quick {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+.quick a {
+  padding: 32px 0;
+  gap: 12px;
+  justify-content: center;
+  position: relative;
+}
+.quick a + a::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  height: 40%;
+  width: 1px;
+  background: var(--color-border);
+}
+.quick a:hover {
+  color: var(--color-accent);
+  background: var(--color-mist);
+}
+.quick svg:first-child {
+  color: var(--color-accent);
+  width: 24px;
+  height: 24px;
+}
+.quick svg:last-child {
+  width: 16px;
+}
+:is(#news, #programs, #about, #life, .reach) {
+  padding-block: var(--section-space);
+}
+.all:hover svg {
+  transform: translateX(4px);
+}
+.feature,
+.digital .wrap {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--gap);
+  align-items: center;
+}
+.campus-image {
+  grid-column: span 6;
+}
+.campus-image img {
+  border-radius: var(--radius-media);
+  width: 100%;
+  aspect-ratio: 1.35;
+  object-fit: cover;
+}
+.feature > div + div {
+  grid-column: 8/-1;
+}
+.feature p {
+  margin: 24px 0 32px;
+}
+.link-list a {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid var(--color-border);
+  padding-block: 16px;
+}
+.link-list a:hover {
+  color: var(--color-accent);
+}
+.gallery {
+  display: grid;
+  grid-template-columns: 7fr 5fr;
+  gap: var(--gap);
+  margin-top: 32px;
+  grid-template-rows: repeat(2, minmax(clamp(196px, 17vw, 260px), auto));
+}
+.gallery a {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: var(--radius-media);
+  color: white;
+  background: var(--color-navy);
+  padding: 24px;
+  align-items: end;
+  justify-content: space-between;
+  gap: 16px;
+}
+.gallery a:first-child {
+  grid-row: span 2;
+  padding: 32px;
+}
+.gallery a:not(:first-child) h3 {
+  font-size: var(--card-title);
+}
+.gallery img,
+.gallery a::after {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+.gallery img {
+  transition: transform 600ms var(--ease-ui);
+}
+.gallery a::after {
+  content: '';
+  background: linear-gradient(transparent 20%, #071c34eb);
+  z-index: -1;
+}
+.gallery a:hover img {
+  transform: scale(1.035);
+}
+.digital {
+  background: var(--color-navy-deep);
+  color: white;
+  overflow: hidden;
+}
+.digital .wrap {
+  padding-top: 72px;
+}
+.digital .wrap > div {
+  grid-column: span 7;
+  padding-bottom: 72px;
+}
+.digital img {
+  grid-column: 8/-1;
+  justify-self: center;
+  align-self: end;
+  width: min(310px, 100%);
+  height: 416px;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 32px 32px 0 0;
+}
+@media (max-width: 1100px) {
+  .quick a {
+    flex-direction: column;
+    gap: 8px;
+    padding: 24px 8px;
+    text-align: center;
+  }
+  .quick svg:last-child {
+    display: none;
+  }
+  .feature > div + div {
+    grid-column: 7/-1;
+  }
+}
+@media (max-width: 900px) {
+  .gallery {
+    grid-template-columns: 1fr 1fr;
+  }
+  .gallery a,
+  .gallery a:first-child {
+    padding: 20px;
+  }
+  .campus-image img {
+    aspect-ratio: 1;
+  }
+}
+@media (max-width: 760px) {
+  .quick {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .quick a {
+    align-items: flex-start;
+    text-align: left;
+    padding: 20px 12px;
+  }
+  .quick a:nth-child(odd)::before {
+    display: none;
+  }
+  .quick a:nth-child(n + 3) {
+    border-top: 1px solid var(--color-border);
+  }
+  .gallery,
+  .feature,
+  .digital .wrap {
+    grid-template-columns: 1fr;
+  }
+  .gallery {
+    margin-top: 24px;
+  }
+  .feature > div + div,
+  .campus-image,
+  .digital .wrap > div,
+  .digital img {
+    grid-column: 1;
+  }
+  .campus-image img {
+    aspect-ratio: 1.5;
+  }
+  .feature {
+    gap: 32px;
+  }
+  .feature p {
+    margin: 16px 0 24px;
+  }
+  .gallery {
+    grid-template-rows: auto;
+  }
+  .gallery a {
+    min-height: 210px;
+  }
+  .gallery a:first-child {
+    grid-row: auto;
+    min-height: 290px;
+  }
+  .digital .wrap {
+    padding-top: var(--section-space);
+  }
+  .digital .wrap > div {
+    padding-bottom: 16px;
+  }
+  .digital img {
+    width: 244px;
+    height: 320px;
+  }
+}

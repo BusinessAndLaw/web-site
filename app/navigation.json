@@ -1,0 +1,263 @@
+[
+  {
+    "title": "Сведения об ОО",
+    "url": "/sveden/",
+    "items": [
+      [
+        "Основные сведения",
+        "/sveden/common/"
+      ],
+      [
+        "Структура и органы управления образовательной организацией",
+        "/sveden/struct/"
+      ],
+      [
+        "Документы",
+        "/sveden/documents/"
+      ],
+      [
+        "Образование",
+        "/sveden/education/"
+      ],
+      [
+        "Руководство и педагогический состав",
+        "/sveden/employees/"
+      ],
+      [
+        "Материально-техническое обеспечение оснащенность образовательного процесса",
+        "/sveden/objects/"
+      ],
+      [
+        "Платные образовательные услуги",
+        "/students/paid_edu/"
+      ],
+      [
+        "Финансово-хозяйственная деятельность",
+        "/sveden/budget/"
+      ],
+      [
+        "Вакантные места для приема и перевода",
+        "/sveden/vacant/"
+      ],
+      [
+        "Доступная среда",
+        "/sveden/ovz/"
+      ],
+      [
+        "Международное сотрудничество",
+        "/sveden/inter/"
+      ],
+      [
+        "Дополнительное образование",
+        "/sveden/added_education/"
+      ],
+      [
+        "Сетевое взаимодействие",
+        "/sveden/networking/"
+      ],
+      [
+        "Организация питания",
+        "/sveden/nutrition/"
+      ],
+      [
+        "Методическая работа",
+        "/sveden/methodical_work/"
+      ],
+      [
+        "Образовательные стандарты и требования",
+        "/sveden/educational-standards/"
+      ],
+      [
+        "Стипендии и иные виды материальной поддержки",
+        "/sveden/scholarships/"
+      ],
+      [
+        "История",
+        "/sveden/history/"
+      ],
+      [
+        "Дипломы и награды",
+        "/sveden/awards/"
+      ],
+      [
+        "Первичная аккредитация специалистов со СМО",
+        "/students/smo/"
+      ]
+    ]
+  },
+  {
+    "title": "Поступающим",
+    "url": "/incoming/",
+    "items": []
+  },
+  {
+    "title": "Студентам",
+    "url": "/students/",
+    "items": [
+      [
+        "Практика",
+        "/students/practice/"
+      ],
+      [
+        "Учебные графики",
+        "/students/uchebnye-grafiki/"
+      ],
+      [
+        "Специальности",
+        "/students/specialties/"
+      ],
+      [
+        "Стоимость обучения",
+        "/students/paid_edu/"
+      ],
+      [
+        "Полезные ссылки",
+        "/students/useful-links/"
+      ],
+      [
+        "Информация ЕГЭ",
+        "/students/inf-EGE/"
+      ],
+      [
+        "Разговоры о важном",
+        "/students/important/"
+      ],
+      [
+        "Россия - мои горизонты",
+        "/students/russia-my-gorizont/"
+      ],
+      [
+        "Мероприятия",
+        "/students/events/"
+      ],
+      [
+        "Система электронного обучения Moodle",
+        "/students/moodle/"
+      ],
+      [
+        "Качество образования",
+        "/students/quality_of_edu/"
+      ],
+      [
+        "Анкетирование",
+        "/students/questionnaires/"
+      ],
+      [
+        "Антитеррор",
+        "/students/anti-terror/"
+      ],
+      [
+        "Безопасность жизнедеятельности",
+        "/students/life-safety/"
+      ],
+      [
+        "Профилактика вредных привычек",
+        "/students/prevention-of-bad-habits/"
+      ],
+      [
+        "Образовательный кредит",
+        "/students/obr-credit/"
+      ],
+      [
+        "Расписание звонков",
+        "/students/call-schedule/"
+      ],
+      [
+        "Расписание занятий",
+        "/students/schedule/"
+      ],
+      [
+        "Электронный журнал",
+        "/students/students/electronic-journal/"
+      ],
+      [
+        "Доска почёта",
+        "/students/hall-of-fame/"
+      ],
+      [
+        "Программа долгосрочных сбережений (ПДС)",
+        "/students/pds/"
+      ],
+      [
+        "Демонстрационный экзамен",
+        "/students/demo_exam/"
+      ]
+    ]
+  },
+  {
+    "title": "Преподавателям",
+    "url": "/certification_of_the_position/",
+    "items": []
+  },
+  {
+    "title": "Трудоустройство",
+    "url": "/employment/",
+    "items": [
+      [
+        "Социальные партнёры",
+        "/employment/social_partners/"
+      ],
+      [
+        "Молодой спецалист",
+        "https://msrabota.ru/"
+      ],
+      [
+        "Банк вакансий",
+        "/employment/bank_of_vacancies/"
+      ],
+      [
+        "В помощь выпускнику",
+        "/employment/to-help-graduate/"
+      ],
+      [
+        "Анализ трудоустройства",
+        "/employment/employment-analysis/"
+      ],
+      [
+        "Центр содействия трудоустройству выпускников",
+        "/employment/center_sodeist/"
+      ],
+      [
+        "Взаимодействие с Центром занятости местного муниципалитета",
+        "/employment/inter-employment-center/"
+      ],
+      [
+        "Бизнес молодых",
+        "https://moibiz93.ru/young-business/"
+      ]
+    ]
+  },
+  {
+    "title": "Новости",
+    "url": "/news/",
+    "items": []
+  },
+  {
+    "title": "Воспитательная работа",
+    "url": "/educational-work/",
+    "items": [
+      [
+        "Студенческое самоуправление",
+        "/educational-work/student-government/"
+      ],
+      [
+        "Правила здорового образа жизни",
+        "/educational-work/rules-of-a-healthy-ifestyle/"
+      ]
+    ]
+  },
+  {
+    "title": "Контакты",
+    "url": "/contacts/",
+    "items": [
+      [
+        "Контакты организации",
+        "/contacts/index.php"
+      ],
+      [
+        "Реквизиты",
+        "/contacts/requisites/"
+      ]
+    ]
+  }
+]

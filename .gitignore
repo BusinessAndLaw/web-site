@@ -1,0 +1,16 @@
+# Next.js and package manager output
+/node_modules/
+/.next/
+/out/
+/coverage/
+/next-env.d.ts
+*.tsbuildinfo
+*.log
+
+# Machine-specific configuration
+.env*
+!.env.example
+.vercel/
+.DS_Store
+Thumbs.db
+__pycache__/

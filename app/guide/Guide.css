@@ -1,0 +1,201 @@
+.press-site main.guide-page {
+  padding-block: 0 var(--section-space);
+}
+.guide-page .crumbs a {
+  min-height: 44px;
+}
+.guide-layout {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--gap);
+  align-items: start;
+  margin-top: clamp(64px, 6vw, 96px);
+}
+.guide-index {
+  grid-column: span 3;
+  display: grid;
+  position: sticky;
+  top: 32px;
+}
+.guide-index a {
+  padding: 16px 14px;
+  min-height: 52px;
+  justify-content: space-between;
+  border-left: 3px solid transparent;
+  color: var(--color-muted);
+  font-weight: 500;
+}
+.guide-index a svg {
+  visibility: hidden;
+}
+.guide-index a[aria-current] {
+  color: var(--color-navy);
+  background: var(--color-surface);
+  border-color: var(--color-accent);
+  font-weight: 600;
+}
+.guide-index a[aria-current] svg,
+.guide-index a:hover svg {
+  visibility: visible;
+}
+.guide-index a:hover {
+  color: var(--color-accent);
+  background: var(--color-mist);
+}
+.guide-body {
+  grid-column: 5/-1;
+  min-width: 0;
+}
+.guide-body section {
+  scroll-margin-top: 24px;
+}
+.guide-body section + section {
+  margin-top: var(--section-space);
+}
+.guide-body h2 {
+  margin-bottom: 28px;
+  font-size: clamp(38px, 3.3vw, 48px);
+}
+.guide-body :is(h2, h3) {
+  text-wrap: pretty;
+}
+.guide-body p + p {
+  margin-top: 12px;
+}
+.guide-body section > h3 {
+  margin: 40px 0 16px;
+}
+.guide-body .textlink:hover {
+  text-decoration-color: currentColor;
+}
+.guide-files,
+.directory-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.guide-files {
+  margin-top: 28px;
+}
+.guide-files li,
+.directory-list li {
+  border-bottom: 1px solid var(--color-border);
+}
+.guide-files li:first-child {
+  border-top: 1px solid var(--color-border);
+}
+.guide-files a,
+.directory-list a {
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  min-height: 64px;
+  padding: 16px 8px;
+  overflow-wrap: anywhere;
+}
+.guide-files a span {
+  margin-right: auto;
+}
+.guide-files small {
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  color: var(--color-muted);
+}
+.guide-files svg,
+.directory-list svg {
+  color: var(--color-accent);
+}
+.guide-files a:hover,
+.directory-list a:hover {
+  color: var(--color-accent);
+  background: var(--color-surface);
+}
+.guide-files + .textlink,
+.directory-list + .textlink {
+  margin-top: 18px;
+}
+@media (min-width: 1001px) and (max-width: 1199px) {
+  .guide-index {
+    grid-column: span 3;
+  }
+  .guide-body {
+    grid-column: 4/-1;
+  }
+}
+@media (max-width: 1000px) {
+  .guide-layout {
+    display: block;
+    margin-top: 24px;
+  }
+  .guide-index {
+    position: static;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 16px;
+    margin-bottom: 44px;
+    border-bottom: 1px solid var(--color-border);
+  }
+  .guide-index a,
+  .guide-index a[aria-current] {
+    background: none;
+    border: none;
+    padding: 8px 0;
+    font-size: 14px;
+    color: var(--color-accent);
+    gap: 4px;
+    min-height: 44px;
+    font-weight: 600;
+  }
+  .guide-index a svg {
+    visibility: visible;
+    width: 16px;
+  }
+}
+@media (max-width: 760px) {
+  .guide-body h2 {
+    font-size: var(--h2);
+    margin-bottom: 20px;
+  }
+  .guide-body section > h3 {
+    margin-top: 32px;
+  }
+  .guide-body section {
+    scroll-margin-top: 8px;
+  }
+  .guide-index {
+    gap: 0 16px;
+    padding-bottom: 12px;
+    margin-bottom: 32px;
+  }
+  .guide-files a {
+    display: grid;
+    grid-template-columns: 20px minmax(0, 1fr) 20px;
+    gap: 6px 12px;
+    padding: 14px 0;
+  }
+  .guide-files a span,
+  .guide-files small {
+    grid-column: 2;
+  }
+  .guide-files svg:first-child {
+    align-self: start;
+  }
+  .guide-files svg:last-child {
+    grid-column: 3;
+    grid-row: 1/3;
+  }
+  .guide-files small {
+    font-size: 12px;
+  }
+  .directory-list a {
+    min-height: 56px;
+    padding: 14px 0;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .guide-files a:hover svg:last-child,
+  .directory-list a:hover svg {
+    transform: translate(2px, -2px);
+  }
+}

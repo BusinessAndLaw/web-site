@@ -1,0 +1,102 @@
+{
+  "list": {
+    "title": "Перечень специальностей",
+    "url": "https://spobip-bel.ru/incoming/ListSpecialties2026-2027NEW.pdf",
+    "bytes": 127684
+  },
+  "seats": {
+    "title": "Количество мест по специальностям",
+    "url": "https://spobip-bel.ru/incoming/TotalNumberPlacesForAdmission2026-2027AcademicYearNEW.pdf",
+    "bytes": 93221
+  },
+  "fees": {
+    "title": "Приказ о стоимости обучения",
+    "url": "https://spobip-bel.ru/students/paid_edu/PaymentOrder1Course2026-new.pdf",
+    "bytes": 370231
+  },
+  "schedule": {
+    "title": "Расписание консультаций и испытаний",
+    "url": "https://spobip-bel.ru/incoming/AdmissionTestScheduleFor2026-2027AcademicYear.pdf",
+    "bytes": 331458
+  },
+  "exam": {
+    "title": "Порядок вступительных испытаний",
+    "url": "https://spobip-bel.ru/incoming/InformationEntranceTests2026.pdf",
+    "bytes": 154850
+  },
+  "law": {
+    "title": "Физическая культура · 40.02.02",
+    "url": "https://spobip-bel.ru/incoming/40.02.02LawEnforcementActivities.pdf",
+    "bytes": 329010
+  },
+  "pre": {
+    "title": "Психологическое тестирование · 44.02.01",
+    "url": "https://spobip-bel.ru/incoming/44.02.01PreschoolEducation.pdf",
+    "bytes": 397212
+  },
+  "primary": {
+    "title": "Психологическое тестирование · 44.02.02",
+    "url": "https://spobip-bel.ru/incoming/44.02.02TeachingPrimarySchools.pdf",
+    "bytes": 399255
+  },
+  "rules": {
+    "title": "Правила приёма на 2026–2027 учебный год",
+    "url": "https://spobip-bel.ru/incoming/AdmissionRules2026-2027.pdf",
+    "bytes": 489665
+  },
+  "conditions": {
+    "title": "Условия приёма",
+    "url": "https://spobip-bel.ru/incoming/AdmissionConditions2026.pdf",
+    "bytes": 382117
+  },
+  "required": {
+    "title": "Полный перечень документов для поступления",
+    "url": "https://spobip-bel.ru/incoming/ListDocumentsForAdmission2026-2027AcademicYear.pdf",
+    "bytes": 202464
+  },
+  "statement": {
+    "title": "Заявление о приёме",
+    "url": "https://spobip-bel.ru/incoming/StatementCutoff2026.pdf",
+    "bytes": 154137
+  },
+  "contract": {
+    "title": "Договор на обучение",
+    "url": "https://spobip-bel.ru/incoming/SampleContract2026new.pdf",
+    "bytes": 161351
+  },
+  "consent": {
+    "title": "Согласие на обработку персональных данных",
+    "url": "https://spobip-bel.ru/incoming/soglas.pdf",
+    "bytes": 393799
+  },
+  "examples": {
+    "title": "Примеры заполнения по специальностям",
+    "url": "https://spobip-bel.ru/incoming/FillingExamples2026.zip",
+    "bytes": 609915
+  },
+  "charter": {
+    "title": "Устав техникума",
+    "url": "https://spobip-bel.ru/sveden/documents/ustav_2025.pdf",
+    "bytes": 386610
+  },
+  "work": {
+    "title": "Правила внутреннего трудового распорядка",
+    "url": "https://spobip-bel.ru/sveden/documents/22.pdf",
+    "bytes": 394278
+  },
+  "plan": {
+    "title": "Комплексный план техникума",
+    "url": "https://spobip-bel.ru/sveden/documents/komplieksnyi-plan.pdf",
+    "bytes": 1346241
+  },
+  "safety": {
+    "title": "Специальная оценка условий труда",
+    "url": "https://spobip-bel.ru/sveden/documents/56.pdf",
+    "bytes": 1727794
+  },
+  "privacy": {
+    "title": "Политика обработки персональных данных · архивная копия",
+    "url": "/documents/83-new.pdf",
+    "bytes": 13727754
+  }
+}

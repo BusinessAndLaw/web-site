@@ -1,0 +1,244 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  background: var(--color-navy-deep);
+  color: white;
+}
+.backdrop,
+.hero::after {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+}
+.backdrop {
+  object-fit: cover;
+  object-position: 68% 48%;
+  opacity: 0;
+  transition: opacity 900ms var(--ease-swap);
+}
+.backdrop.visible {
+  opacity: 1;
+}
+.hero::after {
+  content: '';
+  z-index: -1;
+  background:
+    linear-gradient(90deg, rgba(5, 20, 39, 0.91), rgba(8, 28, 51, 0.65) 38%, transparent 84%),
+    linear-gradient(180deg, #06172bba, transparent 36%, transparent 64%, #06172bd6);
+}
+.center {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  padding-block: 64px;
+}
+.copy {
+  max-width: 630px;
+  animation: slide-in 780ms var(--ease-ui);
+}
+.copy h1 {
+  white-space: pre-line;
+  text-wrap: wrap;
+}
+.copy p,
+.digital p {
+  color: #f3f6fa;
+  max-width: 49ch;
+  margin-top: 24px;
+  font-size: 18px;
+}
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: clamp(24px, 5vh, 64px);
+}
+.count {
+  font-size: 14px;
+  color: #e1e7ed;
+  font-variant-numeric: tabular-nums;
+}
+.count strong {
+  font: 750 24px/1 var(--font-heading);
+  color: white;
+}
+.timeline {
+  flex: 1;
+  margin-inline: 16px;
+  height: 2px;
+  background: #ffffff59;
+}
+.timeline div {
+  background: white;
+  height: 100%;
+  transform-origin: left;
+  animation: run linear both;
+}
+.controls button {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  justify-content: center;
+  background: white;
+  color: var(--color-navy);
+}
+.controls button:enabled:hover {
+  background: var(--color-mist);
+}
+.controls button:first-of-type {
+  background: transparent;
+  color: white;
+  border: 1px solid #ffffff99;
+}
+@keyframes run {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+@keyframes slide-in {
+  from {
+    opacity: 0;
+    translate: 0 12px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+@media (max-aspect-ratio: 4/5) {
+  .backdrop {
+    height: 78%;
+    object-position: 90% center;
+    mask-image: linear-gradient(black 68%, transparent);
+  }
+  .backdrop[data-slide='2'] {
+    object-position: 32% center;
+  }
+  .backdrop[data-slide='3'] {
+    object-position: 51% center;
+  }
+  .center {
+    align-items: flex-end;
+  }
+  .hero::after {
+    background: linear-gradient(
+      180deg,
+      #05172ccf,
+      transparent 23%,
+      #05172c40 33%,
+      #071c35df 63%,
+      #0b1e33 90%
+    );
+  }
+}
+@media (max-width: 760px) {
+  .center {
+    padding-block: 40px;
+  }
+  .copy p,
+  .digital p {
+    margin-top: 16px;
+    font-size: 16px;
+  }
+  .controls {
+    gap: 8px;
+    padding-bottom: 24px;
+  }
+  .controls button {
+    width: 44px;
+    height: 44px;
+  }
+  .timeline {
+    margin-inline: 4px;
+  }
+  .count strong {
+    font-size: 20px;
+  }
+}
+@media (max-width: 540px) {
+  .actions {
+    display: grid;
+  }
+  .actions a {
+    justify-content: space-between;
+  }
+  .copy {
+    width: 100%;
+  }
+}
+@media (max-height: 710px) {
+  .center {
+    padding-block: 24px;
+  }
+  .controls {
+    padding-bottom: 16px;
+  }
+  .hero::after {
+    background: linear-gradient(180deg, #06172ba6, transparent 22%, #06172bd9 48%, #06172b);
+  }
+}
+
+@media (max-width: 340px) {
+  .copy h1 {
+    letter-spacing: -0.06em;
+    word-spacing: -1.5px;
+  }
+}
+@media (max-height: 710px) and (orientation: portrait) {
+  .backdrop {
+    height: 60%;
+  }
+  .center {
+    padding-block: 20px;
+  }
+  .copy p {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-top: 12px;
+  }
+  .copy .actions {
+    margin-top: 16px;
+  }
+  .hero::after {
+    background: linear-gradient(
+      180deg,
+      #06172bcb,
+      transparent 17%,
+      #06172b38 26%,
+      #06172bea 47%,
+      #0b1e33 64%
+    );
+  }
+}
+@media (max-height: 550px) and (orientation: landscape) {
+  .copy h1 {
+    font-size: 36px;
+    white-space: normal;
+  }
+  .copy p {
+    font-size: 15px;
+    max-width: 65ch;
+    margin-top: 8px;
+  }
+  .copy .actions {
+    margin-top: 12px;
+    display: flex;
+  }
+  .center {
+    padding-block: 16px;
+  }
+  .controls {
+    padding-bottom: 8px;
+  }
+  .hero::after {
+    background: linear-gradient(90deg, #05172cf0, #05172c99 65%, #05172c38);
+  }
+}

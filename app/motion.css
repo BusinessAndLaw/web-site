@@ -1,0 +1,266 @@
+header,
+#contacts {
+  --tone: 380ms var(--ease-swap);
+  --lift: 500ms var(--ease-ui);
+}
+
+.actions a,
+.filters button,
+.more,
+.button {
+  --tone: 200ms var(--ease-swap);
+  --lift: 220ms var(--ease-ui);
+}
+.story,
+.brief,
+.quick a {
+  --lift: 280ms var(--ease-ui);
+}
+a,
+button,
+summary {
+  transition:
+    color var(--tone),
+    background-color var(--tone),
+    border-color var(--tone),
+    text-decoration-color var(--tone),
+    box-shadow var(--lift),
+    transform var(--lift),
+    opacity var(--tone);
+}
+svg {
+  transition:
+    transform var(--lift),
+    color var(--tone),
+    background-color var(--tone),
+    border-color var(--tone);
+}
+
+/* Retain native wrapping and avoid shifting the text baseline on hover. */
+:is(
+  .textlink,
+  .source,
+  .archive,
+  .crumbs a,
+  .office-list a,
+  .story-actions a,
+  .share button,
+  .utility a,
+  .utility button,
+  .group > a,
+  .link-list a,
+  footer a:not(.brand, .up, .channels a)
+) {
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 0.29em;
+}
+:is(
+  .textlink,
+  .source,
+  .archive,
+  .crumbs a,
+  .office-list a,
+  .story-actions a,
+  .share button,
+  .utility a,
+  .utility button,
+  .group > a,
+  .link-list a,
+  footer a:not(.brand, .up, .channels a)
+):hover {
+  text-decoration-color: currentColor;
+  text-underline-offset: 0.29em;
+}
+.site-end :is(.brand, .up, .channels a):hover {
+  text-decoration: none;
+}
+.filter-results {
+  display: flow-root;
+  overflow-clip-margin: 12px;
+}
+
+.filters button[aria-pressed='false']:hover {
+  background: var(--color-mist);
+  color: var(--color-navy);
+}
+.office-list summary {
+  --lift: 360ms var(--ease-ui);
+  --tone: 240ms var(--ease-swap);
+  user-select: none;
+}
+.office-list summary:hover svg {
+  color: var(--color-navy);
+}
+.office-list details[open] summary {
+  color: var(--color-accent);
+}
+
+/* Keep native summary semantics and let wrapped phone numbers set the open height. */
+@supports selector(details::details-content) {
+  .office-list details::details-content {
+    display: grid;
+    grid-template-rows: 0fr;
+    opacity: 0;
+    transition:
+      grid-template-rows 360ms var(--ease-swap),
+      opacity 240ms ease,
+      content-visibility 360ms allow-discrete;
+  }
+  .office-list details[open]::details-content {
+    grid-template-rows: 1fr;
+    opacity: 1;
+    transition-delay: 0s, 40ms, 0s;
+  }
+  .office-body {
+    min-height: 0;
+    overflow: clip;
+    overflow-clip-margin: 4px;
+  }
+}
+.gallery-frame {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  transition: opacity 380ms var(--ease-swap);
+}
+.gallery-frame[aria-hidden='true'] {
+  opacity: 0;
+}
+.gallery-frame[aria-hidden='false'] {
+  opacity: 1;
+}
+.previews button {
+  border-radius: 6px;
+  outline: 2px solid transparent;
+  outline-offset: 3px;
+  transition:
+    opacity var(--tone),
+    outline-color var(--tone),
+    transform var(--lift);
+}
+.previews button:focus-visible {
+  outline: 3px solid #1156ad;
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  :is(.actions a, .admission, .more, .map-button, .controls button:enabled, .channels a, .up):hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 17px #091c3621;
+  }
+  .controls button:enabled:first-of-type:hover {
+    background-color: #ffffff21;
+    border-color: #ffffff99;
+  }
+  :is(.filters button[aria-pressed='false'], .previews button):hover {
+    transform: translateY(-2px);
+  }
+  .previews button:hover {
+    opacity: 1;
+  }
+  :is(.textlink, .source, .archive, .office-list a, .headline, .gallery a):hover > svg:last-child {
+    transform: translate(2px, -2px);
+  }
+  .headline:hover > svg,
+  .gallery a:hover > svg {
+    background-color: #ffffff32;
+    border-color: white;
+  }
+  .up:hover svg {
+    transform: translateY(-3px);
+  }
+  .brief:hover,
+  .story:hover {
+    transform: translateY(-3px);
+  }
+  .program:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 28px -12px #15395e38;
+  }
+  [data-view='list'] .program:hover {
+    transform: none;
+    box-shadow: none;
+  }
+  .program:hover .program-subject svg {
+    transform: scale(1.055);
+  }
+  .program:hover .program-arrow svg {
+    transform: translate(2px, -2px);
+  }
+  .site-end :is(.link-columns, .foot-contact, .fine) a:hover {
+    color: white;
+  }
+  .dropdown a:hover {
+    transform: translateX(3px);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  :is(
+    .actions a,
+    .admission,
+    .map-button,
+    .controls button:enabled,
+    .filters button,
+    .more,
+    .menu,
+    .photo-controls button,
+    .up,
+    .previews button
+  ):active,
+  .program:active {
+    transform: scale(0.982);
+    transition-duration: 120ms;
+  }
+  .dropdown:not([hidden]) {
+    animation: reveal 340ms var(--ease-ui);
+  }
+  .photos dialog[open] {
+    animation: reveal 260ms var(--ease-ui);
+  }
+  @media (max-width: 1199px) {
+    nav.opened {
+      animation: reveal 350ms var(--ease-ui);
+    }
+  }
+}
+@keyframes reveal {
+  from {
+    opacity: 0;
+    translate: 0 -6px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .office-list details::details-content {
+    transition: none !important;
+  }
+  :is(.program, .quick a, .section-head a, .admission, .actions a, .link-list a, .lead-story, .all):hover
+    svg {
+    transform: none;
+  }
+  .gallery a:hover img {
+    transform: none;
+  }
+}
+.photos .zoom,
+.photos .photo-controls {
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+  .timeline div {
+    transform: scaleX(0);
+  }
+}

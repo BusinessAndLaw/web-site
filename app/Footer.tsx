@@ -10,6 +10,7 @@ import {
   Navigation,
 } from 'lucide-react'
 import { address, site } from './routes'
+import FileIcon from './guide/FileIcon'
 const admission = '/incoming'
 const groups = [
   [
@@ -202,7 +203,10 @@ export function Footer() {
         <div className="fine">
           <span>© {new Date().getFullYear()} ЧУПОО Техникум «Бизнес и Право»</span>
           <a href={address('/sveden/')}>Сведения об образовательной организации</a>
-          <a href="/documents/83-new.pdf">Персональные данные (архив, PDF)</a>
+          <a href="/documents/83-new.pdf">
+            <FileIcon format="PDF" />
+            Персональные данные (архив, PDF)
+          </a>
         </div>
       </div>
     </footer>

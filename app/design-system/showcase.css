@@ -49,8 +49,7 @@
   border: 1px solid var(--color-border);
   margin-bottom: 8px;
 }
-.demo-row,
-.file-row {
+.demo-row {
   display: flex;
   gap: 16px;
   flex-wrap: wrap;
@@ -67,10 +66,8 @@
   gap: var(--gap);
   align-items: start;
 }
-.file-row {
-  padding: 16px;
-  background: var(--color-surface);
-  border-radius: var(--radius-card);
+.samples .guide-files {
+  margin-top: 0;
 }
 .samples table {
   border-collapse: collapse;

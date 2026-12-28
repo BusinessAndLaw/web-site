@@ -11,6 +11,7 @@ import './Footer.css'
 import Reveal from './Reveal'
 import './editorial.css'
 import './guide/Guide.css'
+import './guide/FileList.css'
 import './motion.css'
 export const metadata = {
   metadataBase: new URL('https://spobip-bel.ru'),

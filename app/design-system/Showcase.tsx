@@ -7,10 +7,10 @@ import {
   ChevronDown,
   ChevronLeft,
   ChevronRight,
-  FileText,
   Info,
   X,
 } from 'lucide-react'
+import { FileList } from '../guide/Guide'
 import { ProgramCard, programs } from '../ProgramCard'
 import { StoryCard } from '../Stories'
 import news from '../news.json'
@@ -142,14 +142,8 @@ export default function Showcase() {
             >
               Повторить анимацию <ArrowRight />
             </button>
-            <div className="file-row">
-              <FileText />
-              <div>
-                <strong>Образец документа</strong>
-                <small>PDF · 320 КБ · 15 мая 2026</small>
-              </div>
-            </div>
-            <small>Пример оформления файла с условными данными</small>
+            <h3>Документы</h3>
+            <FileList items={['rules', 'examples']} />
           </section>
           <section id="data">
             <h2>Таблица</h2>
